@@ -5,7 +5,6 @@ services:
     image: mongo:latest
     volumes:
       - ./backend/data:/data
-      - ./database/init-mongo:/docker-entrypoint-initdb.d
     ports:
       - "27017:27017"
 
