@@ -1,0 +1,4 @@
+# Custom Ignore Files & Directories
+
+.infracost/
+.vscode/
